@@ -1,0 +1,200 @@
+{
+ "cards": [
+  {
+   "name": "LI1",
+   "size": "post",
+   "layout": "rows",
+   "lang": "en",
+   "compact": 1,
+   "coins": false,
+   "tag": "MORNING BRIEF",
+   "title": "Egypt markets",
+   "title2Html": "Sunday <span class=\"n\">27</span> December",
+   "rows": [
+    {
+     "label": "Dollar sell at Banque Misr",
+     "value": "53.93"
+    },
+    {
+     "label": "Gold 21k sell per gram",
+     "value": "5586",
+     "style": "gold"
+    },
+    {
+     "label": "EGX30 close on Thursday",
+     "value": "50761"
+    }
+   ],
+   "note": "Last prices before the week opens",
+   "cta": "All prices on Masaar",
+   "path": "/",
+   "source": "Banque Misr · local gold market · EGX · 27 December 07:07 Cairo"
+  },
+  {
+   "name": "LIA",
+   "size": "post",
+   "layout": "bars",
+   "lang": "en",
+   "compact": 1,
+   "coins": false,
+   "tag": "RATES",
+   "title": "Real interest rate",
+   "title2Html": "down to <span class=\"n\">5.7</span> points",
+   "items": [
+    {
+     "label": "Deposit rate",
+     "value": "20%",
+     "highlight": true
+    },
+    {
+     "label": "Urban CPI Oct",
+     "value": "12.7%"
+    },
+    {
+     "label": "Urban CPI Nov",
+     "value": "14.3%"
+    }
+   ],
+   "noteHtml": "The gap was <b>7.3</b> points in October",
+   "cta": "All official figures on Masaar",
+   "path": "/data",
+   "source": "CBE 17 December 2026 · CAPMAS November 2026"
+  },
+  {
+   "name": "FBA",
+   "size": "post",
+   "layout": "bars",
+   "compact": 1,
+   "coins": false,
+   "tag": "الفايدة والتضخم",
+   "title": "الفرق بين الفايدة والتضخم",
+   "title2Html": "نزل لـ <span class=\"n\">5.7</span> نقطة",
+   "items": [
+    {
+     "label": "فايدة الإيداع",
+     "value": "20%",
+     "highlight": true
+    },
+    {
+     "label": "تضخم المدن أكتوبر",
+     "value": "12.7%"
+    },
+    {
+     "label": "تضخم المدن نوفمبر",
+     "value": "14.3%"
+    }
+   ],
+   "noteHtml": "الفرق كان <b>7.3</b> نقطة في أكتوبر",
+   "cta": "كل الأرقام الرسمية على مسار",
+   "path": "/data",
+   "source": "البنك المركزي 17 ديسمبر 2026 · جهاز الإحصاء نوفمبر 2026"
+  },
+  {
+   "name": "FB1",
+   "size": "post",
+   "layout": "rows",
+   "compact": 1,
+   "coins": false,
+   "tag": "البنزين",
+   "title": "التفويلة بقت أغلى",
+   "title2Html": "<span class=\"n\">100</span> جنيه",
+   "sub": "لو بتفول 40 لتر بنزين 95",
+   "rows": [
+    {
+     "label": "سعر اللتر قبل 10 ديسمبر",
+     "value": "24"
+    },
+    {
+     "label": "سعر اللتر دلوقتي",
+     "value": "26.50",
+     "style": "gold"
+    },
+    {
+     "label": "تفويلة 40 لتر",
+     "value": "1060 جنيه",
+     "style": "gold"
+    }
+   ],
+   "cta": "أسعار الوقود على مسار",
+   "path": "/fuel",
+   "source": "لجنة تسعير المنتجات البترولية · 10 ديسمبر 2026"
+  },
+  {
+   "name": "REEL-1",
+   "size": "story",
+   "layout": "hero",
+   "coins": false,
+   "tag": "البنزين",
+   "cta": "تابع مسار",
+   "path": "/fuel",
+   "source": "لجنة تسعير المنتجات البترولية · 10 ديسمبر 2026",
+   "title": "التفويلة بقت أغلى",
+   "big": "100",
+   "line": "جنيه كل مرة لو بتفول 40 لتر بنزين 95"
+  },
+  {
+   "name": "REEL-2",
+   "size": "story",
+   "layout": "bars",
+   "coins": false,
+   "tag": "بنزين 95",
+   "title": "سعر اللتر",
+   "title2Html": "<span class=\"n\">26.50</span> جنيه",
+   "items": [
+    {
+     "label": "قبل",
+     "value": "24"
+    },
+    {
+     "label": "بعد 10 ديسمبر",
+     "value": "26.50",
+     "highlight": true
+    }
+   ],
+   "note": "زيادة 2.50 جنيه في اللتر",
+   "cta": "تابع مسار",
+   "path": "/fuel",
+   "source": "لجنة تسعير المنتجات البترولية · 10 ديسمبر 2026"
+  },
+  {
+   "name": "REEL-3",
+   "size": "story",
+   "layout": "hero",
+   "coins": false,
+   "tag": "40 لتر",
+   "cta": "تابع مسار",
+   "path": "/fuel",
+   "source": "حساب مسار من أسعار 10 ديسمبر 2026",
+   "title": "تفويلة 40 لتر",
+   "big": "1060",
+   "line": "جنيه بدل 960 قبل 10 ديسمبر"
+  },
+  {
+   "name": "REEL-4",
+   "size": "story",
+   "layout": "hero",
+   "coins": false,
+   "tag": "السولار",
+   "cta": "تابع مسار",
+   "path": "/fuel",
+   "source": "لجنة تسعير المنتجات البترولية · 10 ديسمبر 2026",
+   "title": "لتر السولار",
+   "big": "22.50",
+   "line": "جنيه بدل 20.50"
+  },
+  {
+   "name": "REEL-5",
+   "size": "story",
+   "layout": "hero",
+   "coins": false,
+   "tag": "اللي جاي",
+   "cta": "كل الأرقام على مسار",
+   "path": "/fuel",
+   "source": "البنك المركزي المصري · 17 ديسمبر 2026",
+   "big": "المركزي متوقع أثرها يبان في تضخم ديسمبر",
+   "bigNum": false,
+   "bigSize": 84,
+   "lineHtml": "<span style='color:#A3AECB;font-size:52px'>والتضخم يرجع يهدى<br>في الربع الأول من <span class='n'>2027</span></span>"
+  }
+ ]
+}
